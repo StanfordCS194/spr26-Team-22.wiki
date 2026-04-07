@@ -1,0 +1,4 @@
+- [ ] Create your team's internal Wiki home page (reference examples are available [here](https://github.com/StanfordCS194/Home/blob/master/documentationExamples.md))
+- [x] Sign up for an SGM slot
+- [ ] Post a “hello” message on a group Slack channel that includes your CA
+- [ ] Benchmark, brainstorm, need find
