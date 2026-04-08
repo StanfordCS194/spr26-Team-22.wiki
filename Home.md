@@ -1,10 +1,8 @@
-# ### Team Name: Victorious
+Team Name: Victorious
 Team Logo: Coming Soon
 Team theme music: Also coming soon
 Project synopsis: Also coming soon!
 
-
-Welcome to the spr26-Team-22 wiki!
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses | Contact Information ( Phone # & Email) |
 | --- | --- | --- | --- | --- | --- |
