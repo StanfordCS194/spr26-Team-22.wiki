@@ -1,6 +1,8 @@
-Team Name: Victorious
+# Team Name: Victorious
 Team Logo: Coming Soon
+\
 Team theme music: Also coming soon
+\
 Project synopsis: Also coming soon!
 
 
