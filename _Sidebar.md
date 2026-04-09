@@ -8,4 +8,4 @@
 - Miscellaneous Musings
     - [Lessons from Improv Wisdom](https://github.com/StanfordCS194/spr26-Team-22/wiki/Lessons-from-Improv-Wisdom)
     - [Making the Optimal Cereal](https://github.com/StanfordCS194/spr26-Team-22/wiki/Making-the-Optimal-Cereal)
-- [History of the Internet](https://github.com/StanfordCS194/spr26-Team-22/wiki/History-of-the-Internet)
+````- [History of the Internet](https://github.com/StanfordCS194/spr26-Team-22/wiki/History-of-the-Internet)
