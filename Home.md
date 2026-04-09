@@ -12,9 +12,9 @@ Coming soon!
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses | Contact |
 | --- | --- | --- | --- | --- | --- |
-| Jasmine ![alt](https://media.licdn.com/dms/image/v2/D5603AQG-WE0Ji3dlxQ/profile-displayphoto-crop_800_800/B56Zy8PvKHH8AI-/0/1772684772450?e=1777507200&v=beta&t=pSrbLMemurjvEmB8VUUsQn1Uo6Z2eF7yxSWQ3JkrjjY)| Frontend, backend, AI, management, algorithms | very flexible unless I am passionate about something, like to get details fleshed out as soon as possible, creative | coding! | not the strongest coder | Email: jasagye@stanford.edu Phone Number: 571-320-9319|
+| Jasmine ![alt](https://media.licdn.com/dms/image/v2/D5603AQG-WE0Ji3dlxQ/profile-displayphoto-crop_800_800/B56Zy8PvKHH8AI-/0/1772684772450?e=1777507200&v=beta&t=pSrbLMemurjvEmB8VUUsQn1Uo6Z2eF7yxSWQ3JkrjjY)| Frontend, backend, AI, management, algorithms | very flexible unless I am passionate about something, like to get details fleshed out as soon as possible, creative | coding! | not the strongest coder | Email: jasagye@stanford.edu |
 | Gracielly ![57D3DAC8-B88C-44DD-9229-7398DF3D22D4_1_105_c](https://github.com/user-attachments/assets/9360a3dc-7fed-49d4-ae4c-51e0b301713d) | ui/ux design, frontend, full stack development | creative, depth-oriented, analytical, collaborative, intj | working cross-culturally | insomnia | Email: gabreu@stanford.edu 
-| Lauren | graphics, data processing, computational biology   | adaptability, creativity | learn more about app making or website making instead of just pure coding. | Tendency to procrastinate | Phone: 650-644-6532 / Email: lauren31@stanford.edu |
+| Lauren | graphics, data processing, computational biology   | adaptability, creativity | learn more about app making or website making instead of just pure coding. | Tendency to procrastinate | Email: lauren31@stanford.edu |
 | Yusra | AI, frontend, algorithms, data, design | creativity, problem solving, curiosity | engaging in the different phases of software design | no iOS experience | Email: yusabd@stanford.edu |
 | Nick Riedman ![RSD24_064_0571a](https://github.com/user-attachments/assets/b5ce5740-c173-4186-b68f-92d9b88cae7e) | iOS engineering, firebase, networking, parallel computing | detail-oriented, curious, analytical | practice working well with a team | sometimes hyper-fixate on ideas too soon | nriedman {at} stanford.edu |
 
