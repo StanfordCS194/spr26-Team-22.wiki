@@ -1,5 +1,3 @@
-**TODO:** Fill in a checklist of things for everyone to complete.
-
 - [ ] One teammate creates a milestone.
 - [ ] Each teammate creates a fictitious issue and associates it with the milestone, making sure to A) Leave a comment and B) Assign the issue to a teammate. 
 - [ ] Each teammate who has now been assigned an issue adds one or more teammates to the issue, leaving a comment indicating as much. (i.e. “Adding Jane Doe who has experience with…”).
