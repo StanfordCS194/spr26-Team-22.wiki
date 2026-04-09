@@ -1,5 +1,7 @@
 ## Documentation
 - [Home](https://github.com/StanfordCS194/spr26-Team-22/wiki)
+- Brainstorming
+    - [Scratch Board](https://miro.com/welcomeonboard/MjBBTUVrWEk3cnZQVVRvZU9pNjA5ejdXNDlVT0FQS3JwbU8vZUNxNG1rSGRkc0Z4UjJoa05qd2poSWZENmlzT293LzVvK0ZEbVY5RGkyQWpQVFpWa3Vhaklpc3dWNUZqUUhUb2gwL0V0VHRFTUNSeGdOMGgzQWVndGhJU1p6U0d0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=4158393303)
 - Team Meetings
     - [April 7th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-7th))
     - [April 9th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-9th))
