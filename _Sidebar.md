@@ -6,6 +6,7 @@
     - [April 7th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-7th))
     - [April 9th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-9th))
 - SGMs
+    - [April 10th](https://github.com/StanfordCS194/spr26-Team-22/wiki/April-10th)
 - Assignments
     - [Startup your Team](https://github.com/StanfordCS194/spr26-Team-22/wiki/Startup-Your-Team-Assignment)
     - [Github for Documentation](https://github.com/StanfordCS194/spr26-Team-22/wiki/GitHub-for-Documentation-Assignment)
