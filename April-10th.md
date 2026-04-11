@@ -14,7 +14,7 @@
 - Fill out when to meet and email Emily regarding SGM availability by EOD
 - Finish upcoming project proposal by Sunday
 
-### Notes:
+**Notes:**
 
 - SGMs part of attendance grade
 - AI use fine for coding as long as understand code
