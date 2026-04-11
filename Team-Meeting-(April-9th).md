@@ -14,5 +14,5 @@
 
 **Next Meeting:**
 
-Class on Friday April 10th at 12:30pm,
+No Class on Friday April 10th at 12:30pm,
 SGM on Friday April 10th at 5:30pm
