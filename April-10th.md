@@ -3,9 +3,8 @@
 ### Discussion Topics:
 
 - Quick Introductions
-- Startup Your Team Walkthrough
-- Github for Documentation Walkthrough
-- Each Teammate Share Development Environment and Git Use
+- Startup Your Team and Github for Documentation Walkthroughs went well
+- Each Teammate Shared Development Environment and Git Use
 - Scheduling SGMs
 
 ### Action Items:
