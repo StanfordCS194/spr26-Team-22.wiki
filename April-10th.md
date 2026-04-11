@@ -11,7 +11,7 @@
 ### Action Items:
 
 - Make sure to preview assignments in canvas in case user interviews/feedback required
-- Fill out when to meet and email Emily regarding SGM availability by EOD
+- Fill out when2meet [here](https://www.when2meet.com/?36121178-fj2q7) and email Emily regarding SGM availability by EOD
 - Finish upcoming project proposal by Sunday
 
 **Notes:**
