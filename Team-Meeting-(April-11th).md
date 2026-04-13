@@ -11,4 +11,4 @@
 
 **Next Meeting:**
 
-Sunday, April 12th @ 8:00pm
+Sunday, April 12th @ 9:00pm
