@@ -9,6 +9,7 @@
     - [April 9th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-9th))
     - [April 11th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-11th))
     - [April 12th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-12))
+    - [April 17th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-17th))
 - SGMs
     - [April 10th](https://github.com/StanfordCS194/spr26-Team-22/wiki/April-10th)
     - [April 13th](https://github.com/StanfordCS194/spr26-Team-22/wiki/SGM-Meeting-(April-13))
