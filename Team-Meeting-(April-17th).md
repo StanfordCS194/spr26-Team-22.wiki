@@ -38,5 +38,49 @@ calendar for social relationship maintenance
 
 based on texting frequency for e.g.
 
-## Consolidated Ideas:
+**Design philosophy:** Build a set of focused primitive features that the user can compose to achieve their goals of maintaining friendships?
 
+Potential Primitives:
+- Find time we're both free.
+- Identify a thing to do in free time.
+
+**Visualize Memories**
+- Creative visualizations for reflecting on memories
+- User has creative agency too
+- Integrate AI tools to make it more than a slideshow of pictures
+- Worry: incentivize people to spend time on the app, not offline
+
+Planning Board: Assist with planning
+- Collaborative, creative
+- Good for a potluck or community event
+
+iMessage extension
+- Send an event to a friend, they can say yes and then it goes right into the calendar?
+
+AI Voice Assistant:
+- Voice modality for scheduling events using natural language
+- AI Agent uses analytics about friendships to suggest when to hang out and what to do
+
+## Ideas:
+
+- [Drift](https://apps.apple.com/us/app/drift-relationship-tracker/id67578867290)-like product that track the state of friendships and assist user in intervening when friendships aren't being maintained (will need to differentiate).
+- Social calendar product that consolidates information about friends in one place and allows the user to easily schedule social events.
+- iMessage extension for scheduling events.
+- AI voice assistant connected to friendship analytics and calendars.
+
+
+**Main Focus:** Helping a person engage more with peers.
+
+An app that focuses on maintaining friendships by enabling spontaneous hangouts -- either by iMessage extension, voice AI assistant, or mobile application. Includes recommended activities to lower cognitive burden of scheduling things (can be as low effort as grocery shopping or going on a walk).
+
+## Next Steps:
+
+1. Email / Slack TA for feedback by today.
+2. Make a final decision on project features.
+3. Update the PRD.
+4. Send the PRD to Jay for feedback by Monday (earlier better).
+5. Consolidate feedback from Jay.
+6. Implement MVP by Wednesday.
+7. Pitch to target audience and get feedback for assignment on Friday.
+
+**Next Meeting:** Over the weekend.
