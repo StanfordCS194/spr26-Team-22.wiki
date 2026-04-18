@@ -1,6 +1,6 @@
 **Attendees:** Lauren, Gracielly, Jasmine, Yusra, Nick
 
-## Minutes:
+## Brainstorming:
 
 Pivoting into prioritizing deepening connections.
 
@@ -37,3 +37,6 @@ nudges for birthdays and send a message
 calendar for social relationship maintenance
 
 based on texting frequency for e.g.
+
+## Consolidated Ideas:
+
