@@ -1,4 +1,4 @@
-**Attendees:** Lauren, Gracielly, Jasmine, Yusra, Nick
+**Attendees:** All
 
 ## Brainstorming:
 
