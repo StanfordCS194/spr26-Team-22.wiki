@@ -18,7 +18,7 @@
 - Assignments
     - [Startup your Team](https://github.com/StanfordCS194/spr26-Team-22/wiki/Startup-Your-Team-Assignment)
     - [Github for Documentation](https://github.com/StanfordCS194/spr26-Team-22/wiki/GitHub-for-Documentation-Assignment)
-    - [Customer Discovery](https://docs.google.com/document/d/1NmFHxByTzBQxxwNxCuraOZ6AXGwDAfKD4VECwXRigBA/edit?tab=t.0#heading=h.174y1za2yhz7)
+    - [Customer Discovery Summary](https://docs.google.com/document/d/1NmFHxByTzBQxxwNxCuraOZ6AXGwDAfKD4VECwXRigBA/edit?tab=t.0#heading=h.174y1za2yhz7)
 - LGMs
     - [April 17th](https://github.com/StanfordCS194/spr26-Team-22/wiki/April-17th)
 - Resources
