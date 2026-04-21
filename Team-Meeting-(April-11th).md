@@ -1,4 +1,4 @@
-**Attendees:** Gracielly, Lauren, Nick, Yusra, Jasmine
+**Attendees:** All
 
 ### Discussion Topics:
 
