@@ -20,6 +20,8 @@
     - [Github for Documentation](https://github.com/StanfordCS194/spr26-Team-22/wiki/GitHub-for-Documentation-Assignment)
 - LGMs
     - [April 17th](https://github.com/StanfordCS194/spr26-Team-22/wiki/April-17th)
+- Resources
+    - [Stanford Spezi](https://github.com/StanfordSpezi)
 - Miscellaneous Musings
     - [Lessons from Improv Wisdom](https://github.com/StanfordCS194/spr26-Team-22/wiki/Lessons-from-Improv-Wisdom)
     - [Making the Optimal Cereal](https://github.com/StanfordCS194/spr26-Team-22/wiki/Making-the-Optimal-Cereal)
