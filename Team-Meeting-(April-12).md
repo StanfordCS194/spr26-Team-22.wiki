@@ -6,7 +6,9 @@ Final Review of PRD for submission
 - Discussed friend network algorithm (e.g. impact of removing a friend on network)
 
 Attendees: Yusra, Jasmine
+
 Final Review of PRD for submission
 
 Attendees: Yusra, Nick
+
 Final Review of PRD for submission
