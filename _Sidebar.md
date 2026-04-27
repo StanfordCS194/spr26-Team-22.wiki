@@ -24,6 +24,7 @@
     - [Customer Discovery Summary](https://docs.google.com/document/d/1NmFHxByTzBQxxwNxCuraOZ6AXGwDAfKD4VECwXRigBA/edit?tab=t.0#heading=h.174y1za2yhz7)
 - LGMs
     - [April 17th](https://github.com/StanfordCS194/spr26-Team-22/wiki/April-17th)
+    - [April 27th](https://github.com/StanfordCS194/spr26-Team-22/wiki/April-27th)
 - Resources
     - [Stanford Spezi](https://github.com/StanfordSpezi)
 - Miscellaneous Musings
