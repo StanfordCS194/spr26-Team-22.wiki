@@ -5,7 +5,9 @@
     - [PRD](https://docs.google.com/document/d/1zphaR5EZ39aUtB_diQDUTxDYadR6FcWdN9CuHJtg_GM/edit?usp=sharing)
     - [Messaging Activation Matrix](https://docs.google.com/spreadsheets/d/1ixapM6J2ZwQlaw0dP28aNl1Gwjaz36cbqDR7gLvpv_I/edit?usp=sharing)
     - [Customer Discovery](https://docs.google.com/document/d/1JG33YPo8K80NN3fEK5bLiHH0QMMae-a5Ii0X9cW__8U/edit?usp=sharing)
-    - [Measures for Success](https://docs.google.com/document/d/1ijzkcVhVvRipmXEV6YQ-Re-A0leL4eb8UX9JjzWxsA0/edit?tab=t.0#heading=h.56dtsgnutwlf)
+    - [Measures for Success](https://docs.google.com/document/d/1ijzkcVhVvRipmXEV6YQ-Re-A0leL4eb8UX9JjzWxsA0/edit?
+    - [Pitch Deck](https://www.canva.com/design/DAHHcNfHgMQ/z4Zu8N9iYQyDdcvqzlZEyg/edit)
+tab=t.0#heading=h.56dtsgnutwlf)
 - Team Meetings
     - [April 7th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-7th))
     - [April 9th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-9th))
