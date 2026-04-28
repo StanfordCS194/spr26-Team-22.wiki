@@ -1,5 +1,9 @@
 **Attendees:** Nick, Yusra, Gracielly, Jasmine, Lauren
 
+Overall, making a product direction shift where we're moving away from heavy calendar integration based on user feedback; preference now is to centralize features in-app rather than outsourcing to other services.
+
+iMessage extension: pros include solving the cold start problem and inviting users without the app; concern is user control over messages; flagged as a post-Demo Day 2 stretch goal.
+
 ## List of Demo Day 2 Features
 
 ### Customizable suggestions
