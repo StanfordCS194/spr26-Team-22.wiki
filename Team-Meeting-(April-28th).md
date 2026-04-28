@@ -43,3 +43,6 @@ How do we know the user and the invitee are both free?
 
 - Finish Demo Day 1 features
 - Assign Demo Day 2 features to team members and start work on them
+- Lauren gives Demo Day 1 pitch deck presentation
+- Yusra gives Demo Day 1 MVP walkthrough
+- Jasmine finishes integrating notifications with updating app state
