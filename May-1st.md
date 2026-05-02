@@ -4,14 +4,14 @@ Today we met with Emily to discuss feedback from demo day.
 
 Going forward, we are prioritizing:
 
-Implementation supporting multiple calendars (ical, Microsoft)
-More nice-to-have features
+Implementation supporting multiple calendars (iCal, Microsoft)
+More nice-to-have features (Home Screen widget, etc.)
 maximizing off-app engagement
 
 
 Reminders:
 
-individual contributions evaluation will be discussed in class
+Individual contributions evaluation will be discussed in class
 
 Measure for Success due soon (May 6)
 
