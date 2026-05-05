@@ -10,6 +10,6 @@
 
 **Next Meeting**
 
-Monday, May 11h, 6:30 PM
+Monday, May 11th @ 6:30 PM
 
 
