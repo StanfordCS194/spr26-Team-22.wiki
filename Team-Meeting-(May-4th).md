@@ -1,7 +1,7 @@
 **Attendees**: All
 
 ## Discussion Topics
-* Finished Measure for Success
+* Finished Measures for Success
 * Assigned all Demo Day 2 Features
 * Backend mostly not needed, TBD
 
