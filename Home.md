@@ -6,7 +6,7 @@ Team theme music: [Rocky Theme by Gonna Fly Now](https://www.youtube.com/watch?v
 
 ## Our Project
 
-Coming soon!
+Eta is a social app that helps busy people maintain their friendships by using AI to suggest low-effort and personalized hangout ideas. It reduces the cognitive and logistical friction of maintaining weak ties by guiding users from suggestion to sent invite.
 
 # Meet the Team
 
