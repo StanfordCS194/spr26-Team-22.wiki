@@ -8,7 +8,7 @@
     - [Measures for Success](https://docs.google.com/document/d/1ijzkcVhVvRipmXEV6YQ-Re-A0leL4eb8UX9JjzWxsA0/edit?)
     - [Pitch Deck](https://canva.link/ekiftf1eyntsvl0)
     - [Test Plan](https://docs.google.com/document/d/1PJKF7zcKS5yacjNB8xdIHKnznHDAZYj2UByIwGWQHV0/edit?tab=t.0)
-    - [Demo Day 2](https://github.com/StanfordCS194/spr26-Team-22)
+    - [Demo Day 2](https://docs.google.com/document/d/1Xz8u07_YZ4EoPnQeDBAzaMy307fpvGPK2PWFDvV846g/edit?tab=t.0)
 
 - Team Meetings
     - [April 7th](https://github.com/StanfordCS194/spr26-Team-22/wiki/Team-Meeting-(April-7th))
