@@ -1,6 +1,6 @@
 **Attendees**: All
 
-## Discussion Items
+## Discussion Topics
 * Progress update on demo day 2 features
 * Demo day 2 presentation and test plan (instructions, instrumentation, manual notes, survey)
 
