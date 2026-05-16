@@ -1,1 +1,5 @@
-.
+Attendees: All
+
+Discussion Items
+
+*
