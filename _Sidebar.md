@@ -28,7 +28,7 @@
     - [April 20th](https://github.com/StanfordCS194/spr26-Team-22/wiki/SGM-Meeting-(April-20th))
     - [May 1st](https://github.com/StanfordCS194/spr26-Team-22/wiki/SGM-Meeting-(May-1st))
     - [May 8th](https://github.com/StanfordCS194/spr26-Team-22/wiki/SGM-Meeting-(May-8th))
-    - [May 15th](https://github.com/StanfordCS194/spr26-Team-22/wiki/May-15-Notes)
+    - [May 15th](https://github.com/StanfordCS194/spr26-Team-22/wiki/SGM-Meeting-(May-15th))
 
 
 - Assignments
