@@ -1,3 +1,5 @@
+**Attendees**: Lauren, Nick, Gracielly, Yusra
+
 -submit blurb (assignment on canvas)
 -promo/demo video 
    - for demo, it's fine to have on team devices
